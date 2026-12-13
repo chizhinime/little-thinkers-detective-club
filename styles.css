@@ -91,3 +91,37 @@ body{background:var(--paper);font-weight:500}
 .announcement-bar{min-height:30px;background:#17131b;color:#fff;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:5px max(4vw,20px);font:700 9px var(--sans);letter-spacing:.8px;text-transform:uppercase}
 .announcement-bar span:first-child{color:var(--yellow)}.announcement-bar span:last-child{color:#ffb6d8}
 @media(max-width:560px){.announcement-bar{justify-content:center}.announcement-bar span:first-child,.announcement-bar span:last-child{display:none}}
+
+
+/* Chapter 02: playful lesson layout, tuned for shared reading with young children. */
+.lesson-intro{background:#ffe0ef;border:2px solid var(--ink);border-radius:20px;padding:22px 24px;margin:0 0 38px;box-shadow:4px 4px 0 var(--ink)}
+.lesson-kicker{display:inline-block;font:900 10px var(--sans);letter-spacing:1.4px;color:var(--accent);text-transform:uppercase}
+.lesson-intro p{font-size:18px;line-height:1.65;font-weight:700;margin:10px 0 0;color:var(--ink)}
+.lesson-step{position:relative;margin:42px 0;padding:0 0 8px}
+.lesson-step-number{display:inline-grid;place-items:center;width:34px;height:34px;border:2px solid var(--ink);border-radius:50%;background:var(--yellow);font:900 13px var(--sans);box-shadow:2px 2px 0 var(--ink);margin-bottom:10px}
+.article-body .lesson-step h2{margin:7px 0 16px;font-size:clamp(25px,4vw,32px)}
+.article-body .lesson-step h3{font-size:20px;margin:28px 0 12px}
+.detective-list{padding-left:25px}
+.detective-list li{padding:5px 0 5px 4px}
+.magic-question{margin:20px 0;padding:25px 18px;border:2px solid var(--ink);border-radius:18px;background:var(--yellow);box-shadow:5px 5px 0 var(--ink);font:900 clamp(25px,5vw,40px)/1.1 var(--sans);letter-spacing:-1px;text-align:center;color:var(--ink)}
+.example-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:22px 0}
+.example-card{background:#fff;border:2px solid var(--ink);border-radius:16px;padding:16px;box-shadow:3px 3px 0 var(--ink);font-size:14px;line-height:1.55}
+.example-card strong{display:block;font-weight:900;color:var(--ink);margin-bottom:6px}
+.article-body .example-card p{font-size:14px;line-height:1.55;margin:6px 0}
+.example-emoji{display:block;font-size:28px;margin-bottom:8px}
+.breath-card{margin:25px 0;padding:20px 22px;background:#d9f5ec;border:2px solid var(--ink);border-radius:18px;box-shadow:4px 4px 0 var(--ink)}
+.breath-card strong{font-weight:900;font-size:17px}.article-body .breath-card p{margin:8px 0;font-size:15px}
+.case-file{margin:22px 0;padding:22px;background:#fff7d5;border:2px dashed var(--ink);border-radius:18px}
+.case-file p{margin:10px 0}.case-file ul{padding-left:22px}
+.superpower-note{margin:24px 0;padding:18px 22px;border:2px solid var(--ink);border-radius:16px;background:#d9f5ec;box-shadow:4px 4px 0 var(--teal)}
+.superpower-note strong{font-weight:900}.article-body .superpower-note p{margin:5px 0 0}
+.detective-badge{width:min(100%,300px);margin:28px auto;padding:26px 18px 24px;border:4px solid var(--ink);border-radius:28px;background:var(--accent);color:#fff;text-align:center;box-shadow:7px 7px 0 var(--ink);display:flex;flex-direction:column;align-items:center;transform:rotate(-1deg)}
+.badge-star{font-size:38px;color:var(--yellow);line-height:1}.badge-small{font:900 9px var(--mono);letter-spacing:1.2px;margin:8px 0 12px;color:#fff}
+.detective-badge strong{font:900 30px/.95 var(--sans);letter-spacing:-1px}
+.badge-level{display:inline-block;margin:13px 0 8px;padding:7px 18px;border:2px solid var(--ink);border-radius:999px;background:var(--yellow);color:var(--ink);font:900 18px var(--sans)}
+.badge-motto{font:800 9px var(--mono);letter-spacing:1px}
+.parent-note{display:block;margin:45px 0 20px;padding:23px 25px;background:#eee3ff;border:2px solid var(--ink);border-radius:20px;box-shadow:5px 5px 0 var(--ink)}
+.article-body .parent-note h2{font-size:25px;margin:10px 0}
+.article-body .parent-note p,.article-body .parent-note li{font-size:14px;line-height:1.7}
+.parent-note ul{padding-left:22px}
+@media(max-width:650px){.example-grid{grid-template-columns:1fr}.example-card{padding:14px}.lesson-intro{padding:18px}.lesson-intro p{font-size:16px}.parent-note{padding:19px}.magic-question{font-size:27px}}
