@@ -48,7 +48,6 @@ content:[
 '<section class="lesson-step"><span class="lesson-step-number">06</span><h2>You earned your Level 2 badge!</h2><div class="detective-badge"><span class="badge-star">✦</span><span class="badge-small">OFFICIAL JUNIOR DETECTIVE</span><strong>THINKING<br>DETECTIVE</strong><span class="badge-level">LEVEL 2</span><span class="badge-motto">CURIOUS • CAREFUL • KIND</span></div><p>Remember your four detective tools:</p><ol class="detective-list"><li>Secret guesses are guesses we forget we are making.</li><li>Ask: “What else could be true?”</li><li>When feelings get big, breathe first, then check.</li><li>Finding out you were wrong is good detective work!</li></ol></section>',
 '<aside class="parent-note"><span class="lesson-kicker">NOTE FOR PARENTS &amp; TEACHERS</span><h2>Practise the magic question this week</h2><p>Keep this lesson to 5–10 minutes. During the week, gently ask:</p><ul><li>“The sky is grey — what else could be true besides rain?”</li><li>“She did not share — what else could be happening?”</li></ul><p>The goal is not to make a child doubt everything. It is to build a gentle habit: pause, notice the hidden guess, look for another possibility and stay curious.</p></aside>'
 ].join("")
-}
 }];
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const homeView=$("#home-view"),archiveView=$("#archive-view"),articleView=$("#article-view"),aboutView=$("#about-view"),progressBar=$("#progress-bar");
