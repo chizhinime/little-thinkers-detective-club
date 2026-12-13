@@ -4,6 +4,48 @@ Add a new object to ARTICLES below. Give it a unique number and slug.
 Newest chapter first. The homepage, archive and previous/next links update automatically.
 */
 const ARTICLES = [{
+number:"03",slug:"the-why-ladder-and-the-because-bridge",title:"Thinking Detective Level 3: The Why Ladder and the Because Bridge",category:"Critical Thinking",
+excerpt:"Learn to ask why, follow a trail of clues and connect an idea to a reason with one important word: because.",
+deck:"Good detectives do more than say what they think. They ask why, look for clues and explain the reasons behind their ideas.",
+readingTime:"5 min read",coverWord:"Ask why. Find reasons.",tone:"tone-3",
+content:[
+'<p>Welcome back, thinking detective! In the first chapter, you learned to tell facts, opinions and guesses apart. You also learned to ask how you can check an idea. In the second chapter, you discovered the magic question: “What else could be true?”</p>',
+'<p>Now you are ready for two new thinking tools. One helps you ask better questions. The other helps you explain why you think something is true.</p>',
+'<h2>Climb the Why Ladder</h2>',
+'<p>Asking “Why?” helps us look more closely at an idea. Each answer can lead to another question and help us find more clues. Think of it as climbing a little ladder. We will ask three whys — that is plenty for a young detective.</p>',
+'<p>Imagine the dog’s bowl is empty. You think, “The dog must be hungry.” Let’s climb the Why Ladder.</p>',
+'<ol><li><strong>Why do I think the dog is hungry?</strong> Because the bowl is empty.</li><li><strong>Why is the bowl empty?</strong> Perhaps someone ate the food. Perhaps the food was never put in the bowl.</li><li><strong>Why should I check?</strong> Because an empty bowl does not always mean a hungry dog. Maybe the dog has already eaten.</li></ol>',
+'<p>Do you see what happened? The first idea sounded right, but more questions showed us that there could be other explanations. The Why Ladder helps us look for clues instead of stopping at our first guess.</p>',
+'<blockquote>One good “Why?” can lead to another useful clue.</blockquote>',
+'<h2>Build a Because Bridge</h2>',
+'<p>A conclusion is what you think. A reason is why you think it. We can connect them with the word “because.” That is the Because Bridge.</p>',
+'<p>Listen to these examples:</p>',
+'<ul><li>“I think it is cold because I see everyone wearing coats.”</li><li>“I think the toy is lost because it is not in the toy box.”</li><li>“I think my friend is sad because she is crying.”</li></ul>',
+'<p>The word “because” joins an idea to the reason behind it. It helps us explain our thinking instead of simply saying what we believe.</p>',
+'<h3>Does the reason make sense?</h3>',
+'<p>But detectives must check whether the reason really matches the idea. Think about these examples:</p>',
+'<ul><li>“I think it is raining because the sun is shining.” Does that reason fit? No, that is a silly match!</li><li>“I think the soup is hot because I see steam.” Does that reason fit? Yes, it makes sense.</li><li>“I think the cat is a dinosaur because she has fur and says meow.” Does that reason fit? No, that is a silly match!</li><li>“I think the floor is wet because there is water on it.” Does that reason fit? Yes, the reason matches the idea.</li></ul>',
+'<div class="article-note"><strong>Detective question:</strong> Does my reason really help explain what I think, or have I joined two things that do not belong together?</div>',
+'<h2>Good questions are like keys</h2>',
+'<p>Good questions open doors to new clues. Three especially useful questions are:</p>',
+'<ol><li><strong>Why do you think that?</strong></li><li><strong>How do you know?</strong></li><li><strong>What else could be true?</strong></li></ol>',
+'<p>Imagine someone says, “There is a dragon in the kitchen!” You can ask why they think so. Perhaps they heard a loud noise. Then ask how you can check. You might look in the kitchen with a grown-up. Finally, ask what else could have made the noise. Maybe the fridge is humming, or a pot has fallen.</p>',
+'<p>These questions are not for arguing or making someone feel bad. They help us understand what happened and find out which explanation fits the clues.</p>',
+'<h2>Follow the clues: Sam’s tummy ache</h2>',
+'<p>Sam says, “My tummy hurts because I ate too much candy.” Is that a reason that makes sense? It could be. Eating too much candy can make someone’s tummy hurt.</p>',
+'<p>But a thinking detective does not stop there. How could we check? We could ask Sam how much candy he ate, listen to how he feels and ask a grown-up to help.</p>',
+'<p>What else could be true? Maybe Sam is nervous. Maybe he is hungry. Maybe he is feeling sick for another reason.</p>',
+'<p>There can be more than one possible reason. We should listen carefully and let a trusted grown-up help when someone is unwell. A good detective does not pretend to know what has not been checked.</p>',
+'<h2>Put your new tools together</h2>',
+'<p>When you want to understand something, try these steps:</p>',
+'<ol><li><strong>Say what you think.</strong> What is your idea or conclusion?</li><li><strong>Ask why.</strong> What makes you think that? Keep asking until you find useful clues.</li><li><strong>Use because.</strong> Join your idea to the reason that supports it.</li><li><strong>Check the bridge.</strong> Does your reason really fit your idea?</li><li><strong>Stay curious.</strong> Ask how you know and what else could be true.</li></ol>',
+'<p>You can practise with everyday things. If you think the park is closed, ask what makes you think so. If you think someone is angry, ask whether the reason really fits. You might discover that there is more to the story.</p>',
+'<h2>The idea to take with you</h2>',
+'<p>The Why Ladder helps you ask questions and follow clues. The Because Bridge helps you connect what you think to a reason. Both tools make your thinking clearer.</p>',
+'<p>Remember: a good detective does not only say, “I think so.” A good detective can also say, “I think so because…” — and is always ready to check whether the reason makes sense.</p>'
+].join("")
+},{
+
 number:"01",slug:"thinking-detective-training",title:"Thinking Detective Training",category:"Critical Thinking",
 excerpt:"The world is full of claims, opinions and confident guesses. Learn how to pause, ask better questions and follow the clues before deciding what to believe.",
 deck:"Good thinking does not begin with having all the answers. It begins with being curious enough to ask better questions.",
