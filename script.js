@@ -141,7 +141,7 @@ content:[
 '<p>A thinking detective does not rush to fix the first thing they see. They look for the real problem and use clues to understand what is happening.</p>',
 '<p>When a problem feels big, break it into small steps. Do one thing, look again and decide what comes next. Like building a block castle, little steps can help you make something wonderful.</p>'
 ].join("")
-},
+},{
 number:"09",slug:"is-it-a-good-clue",title:"Is It a Good Clue?",category:"Critical Thinking",
 excerpt:"Learn why some clues are stronger than others, and how to check whether information comes from someone who could know and fits with other clues.",
 deck:"A careful detective does not collect just any clue. They ask whether it can be checked, whether the person could know, and whether it fits with the other clues.",
