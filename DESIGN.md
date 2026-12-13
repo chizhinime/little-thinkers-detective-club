@@ -10,29 +10,28 @@ A general-purpose, chapter-based editorial blog. Each published chapter is a sta
 - Articles should read like normal blog posts, not interactive worksheets.
 
 ## Visual concept
-Quiet independent journal: contemporary literary publication with restrained editorial styling.
-- Warm off-white paper, charcoal typography and a controlled terracotta accent.
-- Large serif headlines and comfortable long-form reading typography.
-- Compact monospaced metadata for chapter numbers, categories and reading details.
-- Abstract geometric cover compositions and typographic treatments rather than a fixed mascot or topic-specific illustration.
-- Generous whitespace and a narrow article column.
+Playful, high-energy editorial journal inspired by colorful contemporary home/lifestyle storefronts, adapted for a multi-topic publication rather than commerce.
+- Warm cream surfaces with hot pink, sunny yellow, teal, occasional lilac and bold near-black contrast.
+- Heavy uppercase sans-serif display typography, rounded panels, chunky outlines and offset shadows.
+- Bright abstract geometric cover art and typographic motifs; no fixed mascot or single-topic imagery.
+- Rounded article cards, pill labels and lively section bands balanced with a comfortable long-form reading column.
+- Responsive layouts preserve the energetic palette without sacrificing readability.
 
 ## Tokens
 | Token | Value | Use |
 |---|---|---|
-| Paper | #F8F7F3 | Site background |
+| Paper | #FFF8F3 | Site background |
 | White | #FFFFFF | Inputs and neutral surfaces |
-| Ink | #20231F | Primary text |
-| Muted | #777970 | Supporting text |
-| Line | #E4E2DA | Dividers and borders |
-| Accent | #D75E3F | Links, labels and highlights |
-| Soft | #F0EEE7 | Notes and quiet panels |
+| Ink | #17131B | Primary text |
+| Muted | #625A62 | Supporting text |
+| Line | #F1DCE5 | Dividers and borders |
+| Accent | #EC0875 | Links, labels and highlights |
+| Soft | #FFF0A8 | Notes and bright panels |
 
 ## Typography
-- Display and article headings: Playfair Display.
-- Body and interface: DM Sans.
+- Display, body and interface: DM Sans, using heavy weights for display hierarchy.
 - Metadata: DM Mono.
-- Article body: 16px with 1.9 line height on desktop.
+- Article body: 16px with 1.85 line height on desktop.
 
 ## Information architecture
 - Home: journal introduction, latest/featured chapter and recent chapter cards.
