@@ -33,6 +33,45 @@ content:[
 '<p>Curiosity is more useful than pretending to know everything. When you pause, ask questions and look for evidence, you give yourself a better chance of understanding what is really happening.</p>',
 '<p>So the next time a story sounds unbelievable, do not rush to accept it or dismiss it. Become a thinking detective. Follow the clues.</p>'
 ].join("")
+,{
+number:"02",slug:"hidden-guesses-and-the-magic-question",title:"Thinking Detective Level 2 — Hidden Guesses and the Magic Question",category:"Critical Thinking",
+excerpt:"Our brains sometimes turn guesses into things we think we know. Learn to spot those hidden guesses and ask the magic question: What else could be true?",
+deck:"A secret guess is a guess we forget we are making. The magic question helps us pause, find other possibilities and follow the clues.",
+readingTime:"5–7 min read",coverWord:"What else could be true?",tone:"tone-2",
+content:[
+'<p>Welcome back, Thinking Detective! In Level 1, you learned to ask three important questions: Is it a fact, an opinion or a guess? How can I check? Could I be wrong?</p>',
+'<p>Today, you get a new detective tool. It is a magic question that helps your brain look for more clues.</p>',
+'<h2>Meet the secret guess</h2>',
+'<p>Imagine you see a lunchbox and think, “That is my lunchbox!” But wait — do you know it is yours, or are you making a guess?</p>',
+'<p>A <strong>secret guess</strong> is a guess we forget we are making. We think it is true, even though we have not checked yet. Maybe the lunchbox belongs to your sister. Maybe it belongs to a friend. Maybe it is empty!</p>',
+'<p>Thinking detectives do not stop at “I know.” They ask, “How do I know?”</p>',
+'<blockquote>“What else could be true?”</blockquote>',
+'<h2>Your new magic question</h2>',
+'<p>When you think you know something, ask: <strong>“What else could be true?”</strong> This question helps your brain find another possibility instead of stopping at the first idea.</p>',
+'<h3>Let’s play: What else could be true?</h3>',
+'<p><strong>1. The dog is barking.</strong> Maybe he is hungry. Maybe he saw a cat. Maybe he wants to play.</p>',
+'<p><strong>2. My friend did not say hello to me.</strong> Maybe she did not see me. Maybe she was sad. Maybe she was in a hurry.</p>',
+'<p><strong>3. The cookie is gone.</strong> Maybe someone ate it. Maybe it fell. Maybe it was never there!</p>',
+'<p>Can you think of another possibility? Good detectives do not stop at the first idea. They look for more.</p>',
+'<h2>Feelings can make our brains rush</h2>',
+'<p>Feelings are okay. We all feel excited, angry or scared. But sometimes a big feeling shouts so loudly that we forget to check what is happening.</p>',
+'<ul><li><strong>Excited:</strong> “I want that toy NOW!” Your careful thinker can ask, “Wait, is someone else using it?”</li><li><strong>Angry:</strong> “He took my crayon!” Your careful thinker can ask, “Did he take it, or did it roll away?”</li><li><strong>Scared:</strong> “There is a monster!” Your careful thinker can say, “Let’s check with a torch.”</li></ul>',
+'<p>When a feeling gets very big, try one slow breath. Smell the flower… now blow the candle. Then ask: <strong>“What else could be true?”</strong></p>',
+'<h2>Mini detective story: The missing crayon</h2>',
+'<p>Mia looks in her crayon box. Her red crayon is missing! She thinks, “Leo took it!”</p>',
+'<p><strong>Is that a fact, an opinion or a secret guess?</strong> It is a secret guess. Mia has not checked yet.</p>',
+'<p><strong>What else could be true?</strong> The crayon might have rolled under the table. Someone might have put it in the wrong box. It might even be in Mia’s pocket.</p>',
+'<p><strong>How can Mia check?</strong> She can look under the table, check her pockets and ask Leo kindly.</p>',
+'<p>What if she finds the crayon under the table? Her first idea was wrong — and that is okay!</p>',
+'<div class="article-note"><strong>Detective superpower:</strong> Changing your mind when you find new clues is good thinking. You do not have to be right the first time.</div>',
+'<h2>Your Level 2 detective badge</h2>',
+'<p>You are now a <strong>Thinking Detective Level 2!</strong> Remember your four tools:</p>',
+'<ol><li>Secret guesses are guesses we forget we are making.</li><li>Ask the magic question: “What else could be true?”</li><li>When feelings get big, breathe first, then check.</li><li>Finding out you were wrong is good detective work!</li></ol>',
+'<h2>Keep practising this week</h2>',
+'<p>Try the magic question during everyday moments. The sky is grey — what else could be true besides rain? Someone did not share — what else could be happening? A sound came from the kitchen — what else could have made it?</p>',
+'<p>The goal is not to doubt everything. It is to pause gently, notice a hidden guess, look for another possibility and stay curious. That is what a thoughtful detective does.</p>'
+].join("")
+}
 }];
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const homeView=$("#home-view"),archiveView=$("#archive-view"),articleView=$("#article-view"),aboutView=$("#about-view"),progressBar=$("#progress-bar");
