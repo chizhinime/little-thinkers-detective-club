@@ -86,3 +86,8 @@ body{background:var(--paper);font-weight:500}
  .site-footer{padding:28px 18px}
 }
 @media(max-width:440px){.latest-grid{grid-template-columns:1fr}.post-art{height:190px}.home-intro h1{font-size:44px}.intro-bottom p{max-width:100%}.feature-art{min-height:225px}}
+
+
+.announcement-bar{min-height:30px;background:#17131b;color:#fff;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:5px max(4vw,20px);font:700 9px var(--sans);letter-spacing:.8px;text-transform:uppercase}
+.announcement-bar span:first-child{color:var(--yellow)}.announcement-bar span:last-child{color:#ffb6d8}
+@media(max-width:560px){.announcement-bar{justify-content:center}.announcement-bar span:first-child,.announcement-bar span:last-child{display:none}}
