@@ -33,7 +33,7 @@ content:[
 '<p>Curiosity is more useful than pretending to know everything. When you pause, ask questions and look for evidence, you give yourself a better chance of understanding what is really happening.</p>',
 '<p>So the next time a story sounds unbelievable, do not rush to accept it or dismiss it. Become a thinking detective. Follow the clues.</p>'
 ].join("")
-,{
+},{
 number:"02",slug:"hidden-guesses-and-the-magic-question",title:"Thinking Detective Level 2: Hidden Guesses and the Magic Question",category:"Critical Thinking",
 excerpt:"Sometimes our brains make a guess and forget it is only a guess. Meet the magic question that helps little detectives find another possibility.",
 deck:"A secret guess is a guess we forget we are making. Pause, look for clues and ask: “What else could be true?”",
