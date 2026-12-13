@@ -54,7 +54,7 @@ content:[
 '<p>When something does not fit, pause and ask, “Wait — does that match?” Then look for another explanation and check before you decide. A thoughtful detective follows the clues, even when they lead somewhere unexpected.</p>'
 ].join("")
 },
-const ARTICLES = [{
+{
 number:"06",slug:"the-other-side-of-the-story",title:"The Other Side of the Story",category:"Critical Thinking",
 excerpt:"Learn to listen to both sides of a disagreement and notice when wanting something to be true makes you believe it too quickly.",
 deck:"A fair detective listens before deciding. And when you really want something to be true, you pause and ask whether you have a clue or only a wish.",
@@ -101,7 +101,7 @@ content:[
 '<p>Be curious, be fair and be kind. That is how a thinking detective finds a better picture of the story.</p>'
 ].join("")
 },
-const ARTICLES = [{
+{
 number:"05",slug:"who-told-you-the-source-check",title:"Who Told You? The Source Check",category:"Critical Thinking",
 excerpt:"Learn to ask where information came from, whether the person saw it themselves and how to check with someone else who could know.",
 deck:"A careful detective checks where a clue came from. Who said it? Did they see it themselves? Is there a safe way to check?",
