@@ -1,10 +1,11 @@
 /*
 PUBLISH A NEW CHAPTER:
 Add a new object to ARTICLES below. Give it a unique number and slug.
+Use the article subject as the title; do not add “Thinking Detective Level” or a level number to titles.
 Newest chapter first. The homepage, archive and previous/next links update automatically.
 */
 const ARTICLES = [{
-number:"03",slug:"the-why-ladder-and-the-because-bridge",title:"Thinking Detective Level 3: The Why Ladder and the Because Bridge",category:"Critical Thinking",
+number:"03",slug:"the-why-ladder-and-the-because-bridge",title:"The Why Ladder and the Because Bridge",category:"Critical Thinking",
 excerpt:"Learn to ask why, follow a trail of clues and connect an idea to a reason with one important word: because.",
 deck:"Good detectives do more than say what they think. They ask why, look for clues and explain the reasons behind their ideas.",
 readingTime:"5 min read",coverWord:"Ask why. Find reasons.",tone:"tone-3",
@@ -76,7 +77,7 @@ content:[
 '<p>So the next time a story sounds unbelievable, do not rush to accept it or dismiss it. Become a thinking detective. Follow the clues.</p>'
 ].join("")
 },{
-number:"02",slug:"hidden-guesses-and-the-magic-question",title:"Thinking Detective Level 2: Hidden Guesses and the Magic Question",category:"Critical Thinking",
+number:"02",slug:"hidden-guesses-and-the-magic-question",title:"Hidden Guesses and the Magic Question",category:"Critical Thinking",
 excerpt:"Sometimes our brains make a guess and forget it is only a guess. Meet the magic question that helps little detectives find another possibility.",
 deck:"A secret guess is a guess we forget we are making. Pause, look for clues and ask: “What else could be true?”",
 readingTime:"5–10 min",coverWord:"What else could be true?",tone:"tone-2",
